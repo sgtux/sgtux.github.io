@@ -1,16 +1,93 @@
 <!DOCTYPE html>
-<html lang="pt-br">
-
+<html lang="pt-BR">
 <head>
-    <title>Welcome</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gabriel Santos</title>
+<meta name="description" content="Gabriel Santos — linha do tempo de carreira interativa" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
 </head>
-
 <body>
-    <h3>Welcome to my Page</h3>
-    <a href="./owasp-top-10/">OWASP TOP 10</a><br />
-    <a href="./crescer/">CRESCER</a><br />
-    <a href="./blog/">BLOG</a><br />
-    <a href="./workshop-checklist/">WORKSHOP CHECKLIST</a><br />
-</body>
 
+  <div class="progress-bar" id="progressBar"></div>
+
+  <div class="noise-overlay"></div>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="avatar-wrap">
+        <img class="avatar" src="assets/avatar.jpg" alt="Gabriel Santos" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+        <div class="avatar-fallback">GS</div>
+      </div>
+      <span class="eyebrow">2015 &mdash; Presente</span>
+      <h1>Gabriel <span class="accent-text">Santos</span></h1>
+      <p class="subtitle">Engenharia de software e segurança da informação &mdash; uma jornada, marco a marco.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="content-section">
+      <div class="section-header">
+        <span class="section-eyebrow">Conhecimentos</span>
+        <h2>Tecnologias e práticas do dia a dia.</h>
+      </div>
+      <div class="quadrants-grid" id="quadrants">
+        <!-- quadrants injected via JS -->
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-header">
+        <span class="section-eyebrow">Educação</span>
+        <h3>Formação Acadêmica</h3>
+      </div>
+      <div class="info-grid" id="education">
+        <!-- education injected via JS -->
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-header">
+        <span class="section-eyebrow">Reconhecimento</span>
+        <h3>Certificações</h3>
+      </div>
+      <div class="info-grid" id="certifications">
+        <!-- certifications injected via JS -->
+      </div>
+    </section>
+
+    <section class="timeline-section">
+      <div class="section-header">
+        <span class="section-eyebrow">Trajetória</span>
+        <h3>Timeline</h3>
+      </div>
+      <div class="scroll-hint">
+        <span>Explore minha linha do tempo</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+      </div>
+      <div class="timeline" id="timeline">
+        <!-- milestones injected via JS -->
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="section-header">
+        <span class="section-eyebrow">Próximos Passos</span>
+        <h3>Estudos & Radar</h3>
+      </div>
+      <div class="quadrants-grid" id="future-quadrants">
+        <!-- future quadrants injected via JS -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Feito com <span class="heart">&hearts;</span> &mdash; Gabriel Santos</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
 </html>
